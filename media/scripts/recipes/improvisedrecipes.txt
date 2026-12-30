@@ -1,0 +1,62 @@
+module ImprovisedRecipes {
+    imports {
+        Base
+    }
+ 
+	craftRecipe CraftHandmadeSack_Rags
+	{
+		timedAction = Making,
+		Time = 150,
+		Tags = InHandCraft,
+		category = Tailoring,
+		inputs
+		{
+			item 20 [Base.RippedSheets],
+			item 2 [Base.Twine],
+			item 1 [Base.Rope],
+			item 1 tags[SharpKnife] mode:keep flags[MayDegradeLight;IsNotDull],
+		}
+		outputs
+		{
+			item 1 RealisticBackpacks.Handmade_Sack,
+		}
+	}
+
+	craftRecipe CraftHandmadeSack_Sandbag
+	{
+		timedAction = Making,
+		Time = 150,
+		Tags = InHandCraft,
+		category = Tailoring,
+		inputs
+		{
+			item 1 [Base.EmptySandbag],
+			item 1 [Base.Rope],
+			item 1 tags[SharpKnife] mode:keep flags[MayDegradeLight;IsNotDull],
+		}
+		outputs
+		{
+			item 1 RealisticBackpacks.Handmade_Sack,
+		}
+	}
+
+	craftRecipe CraftHuntingBackpack
+	{
+		timedAction = Making,
+		Time = 300,
+		Tags = InHandCraft,
+		category = Tailoring,
+		inputs
+		{
+			item 15 [Base.LeatherStrips],
+			item 5 [Base.RippedSheets],
+			item 10 [Base.Thread],
+			item 1 tags[Scissors] mode:keep flags[MayDegradeLight;IsNotDull],
+			item 1 tags[SewingNeedle] mode:keep,
+		}
+		outputs
+		{
+			item 1 RealisticBackpacks.Hunting_Backpack,
+		}
+	}
+}

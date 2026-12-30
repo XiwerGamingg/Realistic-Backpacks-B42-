@@ -1,0 +1,4 @@
+Recipe_RU = {
+	Recipe_Craft_Handmade_Sack = "Изготовить самодельный мешок",
+	Recipe_Craft_Hunting_Backpack = "Изготовить охотничий рюкзак",
+}

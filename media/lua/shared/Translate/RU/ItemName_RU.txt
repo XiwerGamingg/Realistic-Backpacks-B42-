@@ -1,0 +1,6 @@
+ItemName_RU = {
+ItemName_Base.Handmade_Sack = "Самодельный мешок",
+ItemName_Base.Hunting_Backpack = "Охотничий рюкзак",
+ItemName_Base.Assault_Backpack = "Штурмовой рюкзак",
+ItemName_Base.Assault_Backpack_Mattress = "Штурмовой рюкзак с матрасом",
+}

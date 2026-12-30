@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<clothingItem>
+    <m_MaleModel>Skinned\Backpacks\Hunting_Backpack_RHand</m_MaleModel>
+    <m_FemaleModel>Skinned\Backpacks\Hunting_Backpack_RHand</m_FemaleModel>
+    <m_GUID>212c0b01-a063-445f-92fc-9edb966cd173</m_GUID>
+	<m_Static>false</m_Static>
+	<m_AllowRandomHue>false</m_AllowRandomHue>
+	<m_AllowRandomTint>false</m_AllowRandomTint>
+	<m_AttachBone></m_AttachBone>
+	<textureChoices>Hunting_Backpack_Green</textureChoices>
+	<textureChoices>Hunting_Backpack_Green_Patch</textureChoices>
+	<textureChoices>Hunting_Backpack_Brown</textureChoices>
+	<textureChoices>Hunting_Backpack_Brown_Patch</textureChoices>
+</clothingItem>

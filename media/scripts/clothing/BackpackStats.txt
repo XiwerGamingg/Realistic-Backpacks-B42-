@@ -1,0 +1,86 @@
+module RealisticBackpacks
+{
+	item Handmade_Sack
+	{
+		DisplayName = Handmade Sack,
+		DisplayCategory = Bag,
+		ItemType = base:container,
+		Weight = 0.5,
+		WeightReduction = 60,
+		Capacity = 20,
+		CanBeEquipped = Back,
+		Icon = Handmade_Sack,
+		PutInSound = PutItemInBag,
+		ClothingItem = Handmade_Sack,
+		BloodLocation = Bag,
+		RunSpeedModifier = 0.98,
+		AttachmentReplacement = Bag,
+		ReplaceInSecondHand = Handmade_Sack_LHand holdingbagleft,
+		ReplaceInPrimaryHand = Handmade_Sack_RHand holdingbagright,
+		WorldStaticModel = Handmade_Sack_Ground,
+		Tags = IsFireFuel,
+	}
+
+	item Hunting_Backpack
+	{
+		DisplayName = Hunting Backpack,
+		DisplayCategory = Bag,
+		ItemType = base:container,
+		Weight = 1.5,
+		WeightReduction = 85,
+		Capacity = 30,
+		CanBeEquipped = Back,
+		Icon = Hunting_Backpack,
+		PutInSound = PutItemInBag,
+		ClothingItem = Hunting_Backpack,
+		BloodLocation = Bag,
+		RunSpeedModifier = 0.98,
+		AttachmentReplacement = Bag,
+		ReplaceInSecondHand = Hunting_Backpack_LHand holdingbagleft,
+		ReplaceInPrimaryHand = Hunting_Backpack_RHand holdingbagright,
+		WorldStaticModel = Hunting_Backpack_Ground,
+		Tags = HasMetal,
+	}
+
+	item Assault_Backpack
+	{
+		DisplayName = Assault Backpack,
+		DisplayCategory = Bag,
+		ItemType = base:container,
+		Weight = 2.0,
+		WeightReduction = 90,
+		Capacity = 45,
+		CanBeEquipped = Back,
+		Icon = Assault_Backpack,
+		PutInSound = PutItemInBag,
+		ClothingItem = Assault_Backpack,
+		BloodLocation = Bag,
+		RunSpeedModifier = 0.95,
+		AttachmentReplacement = Bag,
+		ReplaceInSecondHand = Assault_Backpack_LHand holdingbagleft,
+		ReplaceInPrimaryHand = Assault_Backpack_RHand holdingbagright,
+		WorldStaticModel = Assault_Backpack_Ground,
+		Tags = HasMetal,
+	}
+
+	item Assault_Backpack_Mattress
+	{
+		DisplayName = Assault Backpack Mattress,
+		DisplayCategory = Bag,
+		ItemType = base:container,
+		Weight = 2.1,
+		WeightReduction = 90,
+		Capacity = 45,
+		CanBeEquipped = Back,
+		Icon = Assault_Backpack_Mattress,
+		PutInSound = PutItemInBag,
+		ClothingItem = Assault_Backpack_Mattress,
+		BloodLocation = Bag,
+		RunSpeedModifier = 0.95,
+		AttachmentReplacement = Bag,
+		ReplaceInSecondHand = Assault_Backpack_Mattress_LHand holdingbagleft,
+		ReplaceInPrimaryHand = Assault_Backpack_Mattress_RHand holdingbagright,
+		WorldStaticModel = Assault_Backpack_Mattress_Ground,
+		Tags = HasMetal,
+	}
+}
